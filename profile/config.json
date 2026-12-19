@@ -1,0 +1,127 @@
+{
+  "username": "veerendra-sp",
+  "shortName": "VSP",
+  "role": "MCA Candidate • Web & Python AI Developer",
+  "location": "Shivamogga, Karnataka, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building an animated square-grid GitHub profile README",
+      "date": "today"
+    },
+    {
+      "message": "exploring YOLOv8, OpenCV & applied computer vision",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Smart Zebra Crossing Monitoring System",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "participated in Smart India Hackathon 2026 @ JNNCE",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "building responsive client web apps @ Mitra Softwares",
+      "date": "Feb 2025"
+    },
+    {
+      "message": "init: B.Sc. (DVS College) -> MCA @ JNNCE, Shivamogga",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Flask", "slug": "flask" },
+    { "name": "Django", "slug": "django" },
+    { "name": "Bootstrap", "slug": "bootstrap" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "Scikit-learn", "slug": "scikitlearn" },
+    { "name": "Streamlit", "slug": "streamlit" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "Smart_Zebra_Crossing_System",
+      "url": "https://github.com/veerendra-sp/Smart_Zebra_Crossing_System",
+      "description": "AI pedestrian safety monitor with YOLOv8n, OpenCV, Streamlit & voice alerts.",
+      "language": "Python",
+      "tags": ["yolov8", "opencv", "streamlit"]
+    },
+    {
+      "name": "my_portfolio",
+      "url": "https://github.com/veerendra-sp/my_portfolio",
+      "description": "Interactive developer portfolio with dark/light modes and 3D folio UI.",
+      "language": "JavaScript",
+      "tags": ["html5", "css3", "portfolio"]
+    },
+    {
+      "name": "new-smart-pg-mngt-system",
+      "url": "https://github.com/veerendra-sp/new-smart-pg-mngt-system",
+      "description": "Digital PG management app for rooms, tenants, rent tracking & notices.",
+      "language": "HTML",
+      "tags": ["php", "mysql", "web-app"]
+    },
+    {
+      "name": "snack-ordering",
+      "url": "https://github.com/veerendra-sp/snack-ordering",
+      "description": "Progressive web app for snack ordering with offline service worker.",
+      "language": "JavaScript",
+      "tags": ["pwa", "frontend", "web"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "label": "my_portfolio",
+      "url": "https://github.com/veerendra-sp/my_portfolio",
+      "icon": "portfolio"
+    },
+    {
+      "name": "GitHub",
+      "label": "@veerendra-sp",
+      "url": "https://github.com/veerendra-sp",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "Veerendra S P",
+      "url": "https://www.linkedin.com/in/sp-veerendra-5a0b411ba/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "veerendrasp17@gmail.com",
+      "url": "mailto:veerendrasp17@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F2F7FC",
+      "tile": "#E8F0F9",
+      "border": "#D1DFEE",
+      "text": "#0B1524",
+      "secondary": "#52647A",
+      "squares": ["#E3ECF6", "#A8CEF7", "#58A6FF", "#1D72F3", "#0A43B5"],
+      "portrait": ["#E3ECF6", "#C2DCFA", "#8ABFF8", "#4D9BF7", "#1D72F3", "#0E4EB8", "#072A6E"]
+    },
+    "dark": {
+      "card": "#0A0F16",
+      "tile": "#101824",
+      "border": "#1B2838",
+      "text": "#F2F7FC",
+      "secondary": "#8EA2B8",
+      "squares": ["#111924", "#122D52", "#184F9E", "#257AFD", "#58B4FF"],
+      "portrait": ["#111924", "#10243E", "#153D75", "#1D5CC0", "#2F84FF", "#5BB2FF", "#A3D8FF"]
+    }
+  }
+}
